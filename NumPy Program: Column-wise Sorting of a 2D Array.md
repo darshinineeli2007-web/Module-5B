@@ -13,7 +13,7 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 
 ## 🧾 Program
 ```
-import numpy as np
+import numpy as np 
 rows = int(input("Enter number of rows: ")) 
 cols = int(input("Enter number of columns: "))
 
